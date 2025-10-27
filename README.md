@@ -1,4 +1,4 @@
-# MUET Student Companion - Flutter Scaffold
+# Student Result Manager - Flutter Scaffold
 
 This is a scaffolded Flutter project for the Mobile Application Development (SW-327) assignment.
 
