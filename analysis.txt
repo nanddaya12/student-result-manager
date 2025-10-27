@@ -1,0 +1,1 @@
+This archive contains a runnable Flutter scaffold with mock services. Replace mock Firestore with Firebase implementation as needed.
